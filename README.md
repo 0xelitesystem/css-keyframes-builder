@@ -1,12 +1,12 @@
-# CSS Animation Generator
+# CSS Keyframes Builder
 
 Build CSS @keyframes animations visually. Set the name, duration, delay, timing function, iteration count, direction, and fill mode, edit keyframe stops with per-stop transform and opacity, preview the animation live, and copy the finished CSS with one click. Single HTML file, no external dependencies, works offline.
 
-**Live demo:** https://0xelitesystem.github.io/css-animation-generator/
+**Live demo:** https://0xelitesystem.github.io/css-keyframes-builder/
 
 ## Live demo
 
-https://0xelitesystem.github.io/css-animation-generator/
+https://0xelitesystem.github.io/css-keyframes-builder/
 
 ## Features
 
@@ -43,8 +43,8 @@ The one thing the page saves is your light or dark theme choice, written to `loc
 ## Run locally
 
 ```
-git clone https://github.com/0xelitesystem/css-animation-generator
-cd css-animation-generator
+git clone https://github.com/0xelitesystem/css-keyframes-builder
+cd css-keyframes-builder
 ```
 
 Then open `index.html` in any modern browser, or serve the folder with `python -m http.server` and visit http://localhost:8000/.
