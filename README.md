@@ -1,6 +1,6 @@
 # CSS Keyframes Builder
 
-Build CSS @keyframes animations visually. Set the name, duration, delay, timing function, iteration count, direction, and fill mode, edit keyframe stops with per-stop transform and opacity, preview the animation live, and copy the finished CSS with one click. Single HTML file, no external dependencies, works offline.
+Build CSS `@keyframes` animations visually. Set the name, duration, delay, timing function, iteration count, direction, and fill mode, edit keyframe stops with per-stop transform and opacity, preview the animation live, and copy the finished CSS with one click. Single HTML file, no external dependencies, works offline.
 
 **Live demo:** https://0xelitesystem.github.io/css-keyframes-builder/
 
@@ -15,7 +15,7 @@ https://0xelitesystem.github.io/css-keyframes-builder/
 - Per-stop controls: translate X/Y, scale, rotate, and opacity
 - Live preview box with a replay button, so you can re-run the animation on demand
 - Six common presets: fade-in, slide-in-left, bounce, pulse, shake, spin
-- Complete generated CSS (the @keyframes block plus the animation property on a class) with a copy button
+- Complete generated CSS (the `@keyframes` block plus the animation property on a class) with a copy button
 - Everything recomputes live as you type
 - Light and dark theme toggle, keyboard-usable controls
 
